@@ -22,7 +22,6 @@
 • Schema & Data Manipulation (Queries 49–50): Safely updating table structures (ALTER TABLE, UPDATE) and using TEMPORARY TABLEs prove  can enrich raw data without breaking production tables.
 • Relational Modeling (Queries 51–54): Demonstrating INNER, LEFT, RIGHT, and a MySQL FULL OUTER JOIN workaround (UNION) merge normalized tables cleanly.
 
-
-Added Dashboard screenshot png
+ Add Dashboard Screenshot 2026-12-24 232608.png
 
   
