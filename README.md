@@ -23,6 +23,6 @@
 • Relational Modeling (Queries 51–54): Demonstrating INNER, LEFT, RIGHT, and a MySQL FULL OUTER JOIN workaround (UNION) merge normalized tables cleanly.
 
 
-
+Added Dashboard screenshot png
 
   
